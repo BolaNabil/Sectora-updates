@@ -28,3 +28,7 @@ In Sectora, click the update icon in the side bar, or open **About** and click *
 ## Licence
 
 © 2026 B.N. Released under the GNU Affero General Public License v3.0 or later. The About page inside the program lists the third-party components and their licences.
+
+**Source code.** The complete source code of every release is available to anyone who has the program. To request it, open Sectora, go to **About**, and use **Contact the developer**.
+
+**الكود المصدري.** الكود المصدري الكامل لأي إصدار متاح لأي حد عنده البرنامج. اطلبه من صفحة **عن البرنامج** ← **راسل المطوّر**.
