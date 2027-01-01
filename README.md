@@ -27,8 +27,6 @@ In Sectora, click the update icon in the side bar, or open **About** and click *
 
 ## Licence
 
-© 2026 B.N. Released under the GNU Affero General Public License v3.0 or later. The About page inside the program lists the third-party components and their licences.
+© 2026 B.N. All rights reserved. Sectora is proprietary software, licensed not sold. The full version is unlocked with a per-device serial; the 4-day trial saves a limited set of file types (JPG, PNG, PDF). Copying, distribution, modification or reverse-engineering without the developer's written permission is not allowed. Third-party components (such as pypdfium2, Pillow and NumPy) keep their own open-source licences; the About page inside the program lists them.
 
-**Source code.** The complete source code of every release is available to anyone who has the program. To request it, open Sectora, go to **About**, and use **Contact the developer**.
-
-**الكود المصدري.** الكود المصدري الكامل لأي إصدار متاح لأي حد عنده البرنامج. اطلبه من صفحة **عن البرنامج** ← **راسل المطوّر**.
+© 2026 B.N. — جميع الحقوق محفوظة. برنامج مملوك (Proprietary)، مُرخَّص وليس مُباعًا. النسخة الكاملة تُفتح بسيريال خاص بالجهاز، والفترة التجريبية 4 أيام بتحفظ امتدادات محدودة (JPG وPNG وPDF). يُمنع النسخ أو التوزيع أو التعديل أو عكس الهندسة دون إذن كتابي من المطوّر. المكوّنات الخارجية (زي pypdfium2 وPillow وNumPy) بتحتفظ برخصها المفتوحة الخاصة.
